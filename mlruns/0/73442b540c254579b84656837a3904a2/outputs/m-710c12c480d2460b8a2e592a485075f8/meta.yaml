@@ -1,0 +1,6 @@
+destination_id: m-710c12c480d2460b8a2e592a485075f8
+destination_type: MODEL_OUTPUT
+source_id: m-710c12c480d2460b8a2e592a485075f8
+source_type: RUN_OUTPUT
+step: 0
+tags: {}

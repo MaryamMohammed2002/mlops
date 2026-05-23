@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/0e1981f524c64973bf11ea4e0a78a36b/artifacts
+end_time: 1779504017476
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 0e1981f524c64973bf11ea4e0a78a36b
+run_name: powerful-grub-769
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779504015198
+status: 4
+tags: []
+user_id: maryam

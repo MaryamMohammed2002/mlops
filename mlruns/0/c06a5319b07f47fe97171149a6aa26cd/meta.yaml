@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/c06a5319b07f47fe97171149a6aa26cd/artifacts
+end_time: 1779504204550
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: c06a5319b07f47fe97171149a6aa26cd
+run_name: sincere-squirrel-313
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779504202236
+status: 4
+tags: []
+user_id: maryam

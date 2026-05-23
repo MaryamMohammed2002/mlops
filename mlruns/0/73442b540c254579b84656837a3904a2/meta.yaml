@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/73442b540c254579b84656837a3904a2/artifacts
+end_time: 1779504102712
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 73442b540c254579b84656837a3904a2
+run_name: burly-dog-807
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779504100224
+status: 4
+tags: []
+user_id: maryam
